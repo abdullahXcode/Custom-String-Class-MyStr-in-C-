@@ -80,7 +80,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/abdullahXcode/custom-string-class-mystr-in-cpp.git
-cd MyStr
+cd custom-string-class-mystr-in-cpp
 ```
 
 ---
